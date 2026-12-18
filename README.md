@@ -24,7 +24,7 @@ Every answer is written the way you'd **say it in an interview**: a short answer
 | [01-Fundamentals](01-Fundamentals/) | [SRE terms, simply explained](01-Fundamentals/SRE-8-Terms-Simple-Explained.md) · [Kubernetes deep dive](01-Fundamentals/Kubernetes-Deep-Dive-Interview.md) · [Linux & networking Q&A](01-Fundamentals/AWS-Interview-Questions-Bonus-Linux.md) |
 | [02-Role-Based-400-Questions](02-Role-Based-400-Questions/) | **100 questions per role:** [AWS DevOps](02-Role-Based-400-Questions/AWS-DevOps-Engineer/) · [DevOps](02-Role-Based-400-Questions/DevOps-Engineer/) · [SRE](02-Role-Based-400-Questions/SRE/) · [Cloud Engineer](02-Role-Based-400-Questions/Cloud-Engineer/) |
 | [03-Core-200-Questions](03-Core-200-Questions/) | 200 detailed Q&A across Kubernetes, AWS, Terraform, CI/CD, Docker, Linux, SRE and behavioral |
-| [04-Practice](04-Practice/) | Realistic mock interview transcripts and an answer-quality checklist |
+| [04-Practice](04-Practice/) | Realistic mock interview transcripts, an answer-quality checklist, and an [AI interview coach prompt](04-Practice/AI-Interview-Coach-Prompt.md) (fill in your resume and the job description, and practise with any AI) |
 
 ### Topics covered
 **Kubernetes** (architecture, troubleshooting, networking, security, EKS, Helm, GitOps) · **AWS** (IAM, VPC, EC2, S3, RDS, ELB, CloudWatch, ECS/EKS, Lambda, CodePipeline) · **Terraform & CloudFormation** · **CI/CD** (Jenkins, GitHub Actions, GitLab) · **Docker** · **DevSecOps** · **Linux & networking** · **SRE** (SLOs, error budgets, observability, incidents, chaos, DR) · **Cloud architecture** (Well-Architected, migration, security, cost, Azure/GCP mapping) · **Behavioral** (STAR stories)
