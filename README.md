@@ -10,9 +10,9 @@ Every answer is written the way you'd **say it in an interview**: a short answer
 
 | You are… | Start here |
 |---|---|
-| **New to DevOps** | [Learning Path: From Scratch](00-Learning-Path-From-Scratch.md): prerequisites, labs, free resources, a capstone project |
-| **Have experience, interview soon** | [Role-Based Questions](02-Role-Based-400-Questions/): pick the folder for your job title |
-| **Interview tomorrow** | [The 12 most-asked questions](03-Core-200-Questions/00-INDEX.md#short-on-time-the-12-most-asked-questions) + your role folder's Part 1 |
+| **New to DevOps** | [05-Topics](05-Topics/): 10 topics in order (Linux → Networking → Git → Scripting → Docker → CI/CD → Kubernetes → AWS → Terraform/Ansible → Monitoring/SRE), each with concepts, labs, cheat sheet and interview Q&A. Plan: [Learning Path](00-Learning-Path-From-Scratch.md) |
+| **Working professional, revising** | The `03-Cheat-Sheet.md` and `04-Interview-QA.md` in each [topic](05-Topics/), then the [Role-Based Questions](02-Role-Based-400-Questions/) for your job title |
+| **Interview tomorrow** | [The 12 most-asked questions](03-Core-200-Questions/00-INDEX.md#short-on-time-the-12-most-asked-questions) + your role folder's Part 1 + the cheat sheets |
 
 ---
 
@@ -25,6 +25,7 @@ Every answer is written the way you'd **say it in an interview**: a short answer
 | [02-Role-Based-400-Questions](02-Role-Based-400-Questions/) | **100 questions per role:** [AWS DevOps](02-Role-Based-400-Questions/AWS-DevOps-Engineer/) · [DevOps](02-Role-Based-400-Questions/DevOps-Engineer/) · [SRE](02-Role-Based-400-Questions/SRE/) · [Cloud Engineer](02-Role-Based-400-Questions/Cloud-Engineer/) |
 | [03-Core-200-Questions](03-Core-200-Questions/) | 200 detailed Q&A across Kubernetes, AWS, Terraform, CI/CD, Docker, Linux, SRE and behavioral |
 | [04-Practice](04-Practice/) | Realistic mock interview transcripts, an answer-quality checklist, and an [AI interview coach prompt](04-Practice/AI-Interview-Coach-Prompt.md) (fill in your resume and the job description, and practise with any AI) |
+| [05-Topics](05-Topics/) | **Learn topic by topic:** 10 modules, each with simple concepts, hands-on labs, practice tasks, a one-page cheat sheet and 40–50 interview Q&As |
 
 ### Topics covered
 **Kubernetes** (architecture, troubleshooting, networking, security, EKS, Helm, GitOps) · **AWS** (IAM, VPC, EC2, S3, RDS, ELB, CloudWatch, ECS/EKS, Lambda, CodePipeline) · **Terraform & CloudFormation** · **CI/CD** (Jenkins, GitHub Actions, GitLab) · **Docker** · **DevSecOps** · **Linux & networking** · **SRE** (SLOs, error budgets, observability, incidents, chaos, DR) · **Cloud architecture** (Well-Architected, migration, security, cost, Azure/GCP mapping) · **Behavioral** (STAR stories)

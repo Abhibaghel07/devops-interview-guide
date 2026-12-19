@@ -1,5 +1,7 @@
 # Learning Path: From Scratch to Interview-Ready
 
+This page gives you the **weekly plan**. The full lessons (concepts, labs, cheat sheets and interview Q&A for each step) are in **[05-Topics](05-Topics/)**. Follow topics 01 → 10 in order.
+
 This repo is mainly interview Q&A. If you're **new to DevOps**, learn the basics first with the path below (about 12–16 weeks at 1–2 hours a day), then use the Q&A folders to revise.
 
 **Rule:** for every topic, *read → do the lab → explain it out loud*. Reading alone doesn't work.
