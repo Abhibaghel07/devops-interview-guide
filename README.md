@@ -1,51 +1,57 @@
-# DevOps, SRE & Cloud Interview Guide
+# DevOps Interview Guide
 
-Free interview preparation for **DevOps Engineer, AWS DevOps Engineer, Site Reliability Engineer (SRE) and Cloud Engineer** roles: **600+ questions with spoken-style answers**, fundamentals, a beginner learning path and mock interviews.
-
-Every answer is written the way you'd **say it in an interview**: a short answer first, then details, then the follow-up you'll likely get.
+Learn DevOps **from scratch**, or **revise fast** before an interview. Free, in simple English, with answers written the way you'd **say them in an interview**.
 
 ---
 
-## Where to start
+## Start here: pick one
 
-| You are… | Start here |
+### 1. I'm new to DevOps → [Learn DevOps Step by Step](1-Learn-DevOps-Step-by-Step/)
+Ten topics in order. Each topic has simple concepts, hands-on labs, a one-page cheat sheet, and 40–50 interview questions.
+
+| # | Topic |
 |---|---|
-| **New to DevOps** | [05-Topics](05-Topics/): 10 topics in order (Linux → Networking → Git → Scripting → Docker → CI/CD → Kubernetes → AWS → Terraform/Ansible → Monitoring/SRE), each with concepts, labs, cheat sheet and interview Q&A. Plan: [Learning Path](00-Learning-Path-From-Scratch.md) |
-| **Working professional, revising** | The `03-Cheat-Sheet.md` and `04-Interview-QA.md` in each [topic](05-Topics/), then the [Role-Based Questions](02-Role-Based-400-Questions/) for your job title |
-| **Interview tomorrow** | [The 12 most-asked questions](03-Core-200-Questions/00-INDEX.md#short-on-time-the-12-most-asked-questions) + your role folder's Part 1 + the cheat sheets |
+| 01 | [Linux](1-Learn-DevOps-Step-by-Step/01-Linux/) |
+| 02 | [Networking](1-Learn-DevOps-Step-by-Step/02-Networking/) |
+| 03 | [Git](1-Learn-DevOps-Step-by-Step/03-Git/) |
+| 04 | [Scripting: Bash & Python](1-Learn-DevOps-Step-by-Step/04-Scripting-Bash-Python/) |
+| 05 | [Docker](1-Learn-DevOps-Step-by-Step/05-Docker/) |
+| 06 | [CI/CD](1-Learn-DevOps-Step-by-Step/06-CI-CD/) |
+| 07 | [Kubernetes](1-Learn-DevOps-Step-by-Step/07-Kubernetes/) |
+| 08 | [AWS](1-Learn-DevOps-Step-by-Step/08-AWS/) |
+| 09 | [Terraform & Ansible](1-Learn-DevOps-Step-by-Step/09-Terraform-Ansible/) |
+| 10 | [Monitoring & SRE](1-Learn-DevOps-Step-by-Step/10-Monitoring-SRE/) |
+
+**How:** for each topic, read `01-Concepts` → do `02-Labs-and-Practice` → read `04-Interview-QA` aloud.
+
+### 2. I work in DevOps and want to revise → [Cheat sheets](1-Learn-DevOps-Step-by-Step/) + [Interview Questions by Role](2-Interview-Questions-by-Role/)
+- Open each topic's **`03-Cheat-Sheet.md`** (one page per topic).
+- Then read the 100 questions for your job title:
+  [AWS DevOps Engineer](2-Interview-Questions-by-Role/AWS-DevOps-Engineer/) · [DevOps Engineer](2-Interview-Questions-by-Role/DevOps-Engineer/) · [SRE](2-Interview-Questions-by-Role/SRE/) · [Cloud Engineer](2-Interview-Questions-by-Role/Cloud-Engineer/)
+
+### 3. My interview is tomorrow → [Mock Interviews and Practice](3-Mock-Interviews-and-Practice/)
+1. Read the role folder's **Part 1** for your job title (above).
+2. Read the cheat sheets for the topics in the job description.
+3. Practise with the [mock interview](3-Mock-Interviews-and-Practice/Mock-Interview-Transcript-Realistic-QA.md) and the [AI interview coach prompt](3-Mock-Interviews-and-Practice/AI-Interview-Coach-Prompt.md).
 
 ---
 
-## What's inside
-
-| Folder | Contents |
+## What's in this repo
+| Folder | What it is |
 |---|---|
-| [00-Learning-Path-From-Scratch](00-Learning-Path-From-Scratch.md) | 16-week path: Linux → Docker → CI/CD → AWS → Terraform → Kubernetes → SRE, with labs |
-| [01-Fundamentals](01-Fundamentals/) | [SRE terms, simply explained](01-Fundamentals/SRE-8-Terms-Simple-Explained.md) · [Kubernetes deep dive](01-Fundamentals/Kubernetes-Deep-Dive-Interview.md) · [Linux & networking Q&A](01-Fundamentals/AWS-Interview-Questions-Bonus-Linux.md) |
-| [02-Role-Based-400-Questions](02-Role-Based-400-Questions/) | **100 questions per role:** [AWS DevOps](02-Role-Based-400-Questions/AWS-DevOps-Engineer/) · [DevOps](02-Role-Based-400-Questions/DevOps-Engineer/) · [SRE](02-Role-Based-400-Questions/SRE/) · [Cloud Engineer](02-Role-Based-400-Questions/Cloud-Engineer/) |
-| [03-Core-200-Questions](03-Core-200-Questions/) | 200 detailed Q&A across Kubernetes, AWS, Terraform, CI/CD, Docker, Linux, SRE and behavioral |
-| [04-Practice](04-Practice/) | Realistic mock interview transcripts, an answer-quality checklist, and an [AI interview coach prompt](04-Practice/AI-Interview-Coach-Prompt.md) (fill in your resume and the job description, and practise with any AI) |
-| [05-Topics](05-Topics/) | **Learn topic by topic:** 10 modules, each with simple concepts, hands-on labs, practice tasks, a one-page cheat sheet and 40–50 interview Q&As |
-
-### Topics covered
-**Kubernetes** (architecture, troubleshooting, networking, security, EKS, Helm, GitOps) · **AWS** (IAM, VPC, EC2, S3, RDS, ELB, CloudWatch, ECS/EKS, Lambda, CodePipeline) · **Terraform & CloudFormation** · **CI/CD** (Jenkins, GitHub Actions, GitLab) · **Docker** · **DevSecOps** · **Linux & networking** · **SRE** (SLOs, error budgets, observability, incidents, chaos, DR) · **Cloud architecture** (Well-Architected, migration, security, cost, Azure/GCP mapping) · **Behavioral** (STAR stories)
+| [1-Learn-DevOps-Step-by-Step](1-Learn-DevOps-Step-by-Step/) | **Main course:** 10 topics with concepts, labs, cheat sheets and interview Q&A (about 490 questions) |
+| [2-Interview-Questions-by-Role](2-Interview-Questions-by-Role/) | 100 questions per job title: AWS DevOps, DevOps, SRE, Cloud Engineer |
+| [3-Mock-Interviews-and-Practice](3-Mock-Interviews-and-Practice/) | Mock interview transcripts, an answer checklist, an AI practice prompt |
+| [Other-Resources](Other-Resources/) | Extra material: 16-week learning plan, 200 extra deep-dive questions, fundamentals |
 
 ---
 
-## How to use the answers
-1. Read the **"Answer (say this)"** / **"Short answer"** block **out loud**. Speaking is the skill being tested.
-2. Use **Key points / Detailed explanation** when the interviewer says "go deeper".
-3. Prepare the **Follow-up**: it's usually the next question.
-4. Text in **[brackets]** is a placeholder for *your* real experience. Replace it or skip it. **Never claim experience you don't have**; interviewers check with follow-up questions.
-
-### A method that works for any troubleshooting question
-> "First I **mitigate** to restore service. Then I check ___ with ___. If I see ___, the cause is ___. I fix it by ___, verify with ___, and **prevent** it by ___."
+## How to answer any interview question
+- **Short answer first**, then ask "Should I go deeper?"
+- For troubleshooting: **"First I check ___ with ___. If I see ___, the cause is ___. I fix it by ___, verify it, and prevent it by ___."**
+- If you don't know: "I haven't done that in production, but here's how I'd approach it…"
+- Text in **[brackets]** in answers is a placeholder for **your own real experience**. Never claim experience you don't have.
 
 ---
 
-## Notes
-- Content reflects tools and services as of **2025–2026** (Kubernetes 1.30+, Terraform 1.10+, Helm 3/4). Cloud services change fast, so check the official docs for exact limits and pricing.
-- A few very recent AWS details are marked "check against current docs" in the answers.
-- Found a mistake or want to add a question? Open an issue or a pull request.
-
-If this helped you, ⭐ star the repo so others can find it.
+Content reflects tools as of 2025–2026 (Kubernetes 1.30+, Terraform 1.10+). Check official docs for exact limits and prices. Found a mistake? Open an issue or pull request. If this helped you, star the repo so others can find it.
